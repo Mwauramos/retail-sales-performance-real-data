@@ -1,0 +1,3 @@
+transaction_type,adjustment_value_gbp,lines,invoices
+cancellation,-893979.73,9251,3836
+return_or_adjustment,0.0,1336,1336

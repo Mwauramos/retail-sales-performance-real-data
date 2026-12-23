@@ -1,0 +1,5 @@
+transaction_type,lines,invoices,negative_price_lines,zero_price_lines,signed_value_gbp
+cancellation,9251,3836,0,0,-893979.73
+other,1176,821,2,1174,-22124.12
+return_or_adjustment,1336,1336,0,1336,0.0
+sale,524878,19960,0,0,10642110.804

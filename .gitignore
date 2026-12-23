@@ -1,0 +1,35 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local workbook files
+notebooks/*.xlsx
+
+# Local source and generated transaction-level data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+database/*.db
+database/*.sqlite*
+
+# Local configuration and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local report binaries and Power BI workspace state
+powerbi/*.pbix
+powerbi/*.pbit
+**/.pbi/
+
+# Customer-grain and invoice-level exports are generated locally.
+outputs/summary/customer_summary.csv
+outputs/summary/dim_customers.csv
+outputs/summary/exceptional_transactions.csv

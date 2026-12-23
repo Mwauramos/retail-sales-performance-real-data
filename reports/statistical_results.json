@@ -1,0 +1,20 @@
+{
+  "weekday_kruskal_wallis_h": 55.75407583440704,
+  "weekday_kruskal_wallis_p": 9.131500635997714e-11,
+  "weekday_epsilon_squared": 0.002543553965841788,
+  "weekday_groups_tested": [
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Sunday",
+    "Monday",
+    "Tuesday"
+  ],
+  "invoice_count": 19960,
+  "mean_invoice_gbp": 533.1718839679359,
+  "mean_invoice_bootstrap_95_low": 510.18213922219445,
+  "mean_invoice_bootstrap_95_high": 560.2911920591182,
+  "bootstrap_replicates": 2000,
+  "random_seed": 2026,
+  "interpretation": "Exploratory invoice-level comparison. The same calendar weeks can contribute invoices to multiple weekdays; the test does not establish causation or adjust for seasonal confounding."
+}

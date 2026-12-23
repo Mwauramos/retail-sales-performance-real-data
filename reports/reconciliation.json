@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "source_rows_reconcile": true,
+    "sales_lines_are_classified_sales": true,
+    "sales_quantities_positive": true,
+    "sales_prices_positive": true,
+    "monthly_revenue_reconciles": true,
+    "product_revenue_reconciles": true,
+    "country_revenue_reconciles": true,
+    "rfm_scores_in_range": true,
+    "sqlite_products_match": true,
+    "sqlite_bridge_matches": true,
+    "exclusive_codes": true,
+    "complete_bridge": true,
+    "signed_total_matches": true,
+    "line_values_match": true,
+    "sqlite_revenue_reconciles": true,
+    "sqlite_invoice_count_reconciles": true,
+    "rf_exclusive": true,
+    "rf_totals": true,
+    "scores_preserve_ties": true,
+    "merchandise_sql": true,
+    "cohort_customer_months": true,
+    "cohort_initial": true,
+    "cohort_future": true,
+    "cohort_bounds": true,
+    "weighted_sql": true,
+    "weekday_dates": true,
+    "hourly_total": true,
+    "partial_mom_blank": true,
+    "coverage_month": true,
+    "coverage_country": true
+  },
+  "abc_counts": {
+    "A": 794,
+    "B": 969,
+    "C": 2049
+  },
+  "signed_value_gbp": 9726006.954,
+  "bridge": [
+    {
+      "transaction_type": "cancellation",
+      "lines": 9251,
+      "invoices": 3836,
+      "negative_price_lines": 0,
+      "zero_price_lines": 0,
+      "signed_value_gbp": -893979.73
+    },
+    {
+      "transaction_type": "other",
+      "lines": 1176,
+      "invoices": 821,
+      "negative_price_lines": 2,
+      "zero_price_lines": 1174,
+      "signed_value_gbp": -22124.12
+    },
+    {
+      "transaction_type": "return_or_adjustment",
+      "lines": 1336,
+      "invoices": 1336,
+      "negative_price_lines": 0,
+      "zero_price_lines": 1336,
+      "signed_value_gbp": 0.0
+    },
+    {
+      "transaction_type": "sale",
+      "lines": 524878,
+      "invoices": 19960,
+      "negative_price_lines": 0,
+      "zero_price_lines": 0,
+      "signed_value_gbp": 10642110.804
+    }
+  ],
+  "positive_sales_revenue_gbp": 10642110.804000001,
+  "sql_positive_sales_revenue_gbp": 10642110.804,
+  "positive_sales_invoice_count": 19960,
+  "diagnostics": {
+    "segment_changes": 465,
+    "duplicate_rf_changes": 0,
+    "duplicate_m_changes": 30,
+    "multiple_timestamps": 42,
+    "multiple_hours": 1
+  }
+}
